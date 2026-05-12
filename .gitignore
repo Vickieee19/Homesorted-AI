@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# Virtual env
+venv/
+.env/
+
+# HuggingFace cache
+.cache/
+
+# Chroma DB
+chroma/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
